@@ -1,5 +1,8 @@
+# automatic-data-logging - Microbit v2
 
 > Open this page at [https://jellybean369.github.io/automatic-data-logging/](https://jellybean369.github.io/automatic-data-logging/)
+
+**This code only works on a Microbit v2**
 
 ## Use as Extension
 
